@@ -5,7 +5,19 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no tests are implemented yet \" && exit 1"
+    "test": "mocha",
+    "coverage": "c8 --reporter=text --reporter=lcov npm test"
+  },
+  "c8": {
+    "all": true,
+    "include": [
+      "src/**/*.js"
+    ],
+    "exclude": [
+      "src/.internal/**",
+      "**/.internal/**",
+      "test/**"
+    ]
   },
   "author": "",
   "license": "MIT",
