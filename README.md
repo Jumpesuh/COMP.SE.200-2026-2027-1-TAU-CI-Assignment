@@ -1,6 +1,6 @@
 # COMP.SE.200 Software Testing – CI & Unit Testing Assignment
 
-[![Coverage Status](https://coveralls.io/repos/github/Jumpesuh/COMP.SE.200-2026-2027-1-TAU-CI-Assignment/badge.svg?branch=main)](https://coveralls.io/github/Jumpesuh/COMP.SE.200-2026-2027-1-TAU-CI-Assignment?branch=main)
+[![Coverage Status](https://coveralls.io/repos/github/Jumpesuh/COMP.SE.200-2026-2027-1-TAU-CI-Assignment/badge.svg)](https://coveralls.io/github/Jumpesuh/COMP.SE.200-2026-2027-1-TAU-CI-Assignment)
 
 Unit testing suite and Continuous Integration (CI) pipeline for a JavaScript utility library, created for the **COMP.SE.200 Software Testing** course at Tampere University.
 
