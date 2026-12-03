@@ -18,7 +18,7 @@ Unit testing suite and Continuous Integration (CI) pipeline for a JavaScript uti
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Jumpesuh/COMP.SE.200-2026-2027-1-TAU-CI-Assignment.git](https://github.com/Jumpesuh/COMP.SE.200-2026-2027-1-TAU-CI-Assignment.git)
+   git clone https://github.com/Jumpesuh/COMP.SE.200-2026-2027-1-TAU-CI-Assignment.git
    cd COMP.SE.200-2026-2027-1-TAU-CI-Assignment
    ```
 
